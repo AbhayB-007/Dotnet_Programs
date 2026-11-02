@@ -493,3 +493,4 @@ $RECYCLE.BIN/
 /Dotnet_Projects/Full Stack App Deployment on Azure/MyFullStackApp/backend/Migrations
 /Dotnet_Projects/Full Stack App Deployment on Azure/MyFullStackApp/backend/appsettings.Development.json
 /Dotnet_Projects/Full Stack App Deployment on Azure/TaskFlow-FullStack-DotNet-React/TaskFlow/backend/src/TaskFlow.Infrastructure/Migrations
+/Dotnet_Projects/TaskFlow-FullStack-DotNet-React/TaskFlow/backend/src/TaskFlow.Infrastructure/AzureMigation

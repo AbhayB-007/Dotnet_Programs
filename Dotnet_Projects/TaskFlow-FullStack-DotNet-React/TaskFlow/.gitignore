@@ -18,3 +18,5 @@ dist/
 # project files
 frontend/localhost.pem
 frontend/localhost-key.pem
+backend/src/TaskFlow.Infrastructure/Migrations
+backend/src/TaskFlow.Infrastructure/AzureMigrations
