@@ -18,13 +18,14 @@ public static class DbSeeder
 
         var context = provider.GetRequiredService<AppDbContext>();
         await context.Database.MigrateAsync();
+        var test = context.Database.MigrateAsync();
 
         var roleManager = provider.GetRequiredService<RoleManager<IdentityRole<Guid>>>();
         foreach (var role in new[] { Roles.Admin, Roles.User })
         {
             if (!await roleManager.RoleExistsAsync(role))
                 await roleManager.CreateAsync(new IdentityRole<Guid>(role));
-        }
+        } 
 
         var userManager = provider.GetRequiredService<UserManager<ApplicationUser>>();
         const string adminEmail = "admin@taskflow.local";
